@@ -1,0 +1,15 @@
+INSERT INTO customers VALUES
+(1, 'Rahul', 'Bangalore'),
+(2, 'Anita', 'Mumbai'),
+(3, 'Karan', 'Delhi');
+
+INSERT INTO products VALUES
+(101, 'Laptop', 'Electronics', 60000),
+(102, 'Phone', 'Electronics', 30000),
+(103, 'Headphones', 'Accessories', 2000);
+
+INSERT INTO orders VALUES
+(1, 1, 101, 1, '2024-01-05'),
+(2, 1, 103, 2, '2024-01-10'),
+(3, 2, 102, 1, '2024-01-12'),
+(4, 3, 103, 3, '2024-01-15');

@@ -1,0 +1,15 @@
+-- Revenue per product
+SELECT p.product_name,
+       SUM(o.quantity * p.price) AS revenue
+FROM orders o
+JOIN products p ON o.product_id = p.product_id
+GROUP BY p.product_name;
+
+-- Top selling product
+SELECT p.product_name,
+       SUM(o.quantity) AS total_sold
+FROM orders o
+JOIN products p ON o.product_id = p.product_id
+GROUP BY p.product_name
+ORDER BY total_sold DESC
+LIMIT 1;
